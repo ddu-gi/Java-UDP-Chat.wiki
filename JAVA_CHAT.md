@@ -1,7 +1,7 @@
 ---------
 # 채팅프로그램
 
-##팀원
+## 팀원
 
  - 박세익 [https://github.com/park-se-ik/Java-UDP-Chat]
  - 박동민 [https://github.com/ddu-gi/Java-UDP-Chat]
