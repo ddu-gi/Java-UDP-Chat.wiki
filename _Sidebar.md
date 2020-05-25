@@ -1,1 +1,1 @@
-[[JAVA-CHAT]]
+[[JAVA_CHAT]]
