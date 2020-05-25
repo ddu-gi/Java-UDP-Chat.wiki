@@ -2,6 +2,7 @@
 # 채팅프로그램
 
 ## 포크
+[포크 내용] https://github.com/ddu-gi/Java-UDP-Chat/wiki/%ED%8F%AC%ED%81%AC
 
 ## 수정 및 추가 내역
  - UDP 에서 TCP로 수정
