@@ -11,3 +11,5 @@
  - 채팅방 비밀번호 설정 
  - 파일전송 기능
  - 이모티콘 
+
+[수정 내용] https://github.com/ddu-gi/Java-UDP-Chat/wiki/%EC%88%98%EC%A0%95-%EB%B0%8F-%EC%B6%94%EA%B0%80-%EB%82%B4%EC%97%AD
