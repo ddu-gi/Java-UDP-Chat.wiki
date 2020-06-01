@@ -20,3 +20,8 @@
  - 이모티콘 
 
 [수정 내용] https://github.com/ddu-gi/Java-UDP-Chat/wiki/수정-및-추가-내역
+
+
+## 프로그램 작성 과정 및 문제점
+
+[과정 및 문제점] https://github.com/park-se-ik/Java-UDP-Chat/issues
